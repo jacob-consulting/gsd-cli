@@ -33,6 +33,14 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
 
 ## Unreleased
 
+### Added
+
+- gsd-cli is now licensed under the MIT License; the wheel and sdist include the `LICENSE` file.
+
+### Changed
+
+- The repository moved to [`jacob-consulting/gsd-cli`](https://github.com/jacob-consulting/gsd-cli). Links and the `gsd-cli tui` install hint name the new address; GitHub redirects the old one.
+
 ## [4.0.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v4.0.0) — 2026-12-15
 
 ### Changed

@@ -95,3 +95,7 @@ The preview runs at `http://127.0.0.1:8010`. To use another port, run
 
 Tracking folders `docs/nodes/` and `docs/superpowers/` are excluded from the site
 and search index. Generated output lives in the ignored `site/` directory.
+
+## License
+
+[MIT](LICENSE)
