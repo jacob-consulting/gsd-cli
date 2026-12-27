@@ -194,7 +194,7 @@ class GsdCliTestCase(GsdCliFixture):
 
     def test_tui_extra_message_names_the_release_wheel(self):
         from gsd_cli.cli import tui_extra_message
-        url = ("https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/download/"
+        url = ("https://github.com/jacob-consulting/gsd-cli/releases/download/"
                "v3.2.0/gsd_workflow_cli-3.2.0-py3-none-any.whl")
         self.assertEqual(
             tui_extra_message('3.2.0'),

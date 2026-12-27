@@ -1,7 +1,7 @@
 site_name: GSD CLI
 dev_addr: 127.0.0.1:8010
 site_description: Reproducible runtime, model and reviewer settings for GSD workflows
-repo_url: https://github.com/alexander-jacob/gsd-cli-repo-bootstrap
+repo_url: https://github.com/jacob-consulting/gsd-cli
 edit_uri: edit/main/docs/
 theme: readthedocs
 plugins:

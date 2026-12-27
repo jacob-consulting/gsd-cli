@@ -16,7 +16,7 @@
 When migrating a tracked working config, it removes that file from the Git index
 while keeping the local file. Review the staged change before committing.
 
-The [complete starter policy](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/blob/main/examples/gsd-config-example.json)
+The [complete starter policy](https://github.com/jacob-consulting/gsd-cli/blob/main/examples/gsd-config-example.json)
 is the reference for all required fields. The snippets below are edits within
 that policy, not complete replacement files.
 

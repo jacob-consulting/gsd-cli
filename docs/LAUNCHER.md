@@ -5,14 +5,14 @@
 Use Python 3.10 or newer on Linux/macOS. The package uses Click, Pydantic and POSIX file locking. Install pipx using its [official instructions](https://pipx.pypa.io/stable/installation/), then:
 
 ```sh
-pipx install /absolute/path/to/gsd-cli-repo-bootstrap
+pipx install /absolute/path/to/gsd-cli
 command -v gsd-cli
 gsd-cli --help
 ```
 
 If `~/.local/bin/gsd-cli` is the old copied Python script, inspect it first (`ls -l` and its opening lines). After identifying it as this repository's legacy launcher, move that file to a backup location you choose, then install the package. Do not use pipx `--force` to overwrite an unidentified executable. `task install` runs `pipx install` from this checkout.
 
-To update a local installation, use `pipx install --force /absolute/path/to/gsd-cli-repo-bootstrap` **after confirming that pipx owns the existing command** (`pipx list`). Package upgrades do not overwrite project policy. The development wrapper `./gsd-cli` requires the package source, Click and Pydantic; it is not a single-file distribution.
+To update a local installation, use `pipx install --force /absolute/path/to/gsd-cli` **after confirming that pipx owns the existing command** (`pipx list`). Package upgrades do not overwrite project policy. The development wrapper `./gsd-cli` requires the package source, Click and Pydantic; it is not a single-file distribution.
 
 ## Commands and forwarding
 
@@ -98,7 +98,7 @@ On failure, update or repair the **reported installation** through GSD's update 
 
 Run `gsd-cli init` inside an existing GSD project or a descendant. A `.planning/` directory without any config file is enough, for example right after `gsd-map-codebase`; the nearest one wins, but a bare `.planning/` above the Git repository root or in your home directory is ignored. Init does not create `.planning/`, a GSD roadmap or requirements. Other commands still require `.planning/config.json`, `.gsd-cli/policy.json` or `.gsd-cli/config.default.json`; a project that only has the 3.x files gets a message to run `gsd-cli init`.
 
-Initialization seeds a missing policy from the packaged version-two starter and validates an existing policy. Convert a version-one project policy manually before initialization or launch. [Migration walkthrough](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/blob/main/MIGRATION.md#convert-a-version-one-project-policy)
+Initialization seeds a missing policy from the packaged version-two starter and validates an existing policy. Convert a version-one project policy manually before initialization or launch. [Migration walkthrough](https://github.com/jacob-consulting/gsd-cli/blob/main/MIGRATION.md#convert-a-version-one-project-policy)
 
 The existing `.planning/config.json` remains byte-for-byte unchanged during init. Persistent unmanaged settings seed `.gsd-cli/config.default.json`; starter `gsd_defaults` fills only missing settings, currently `workflow.compact_content=true`. Repeat initialization preserves project policy and local edits. A malformed policy is an error, never grounds to reset it to package defaults.
 

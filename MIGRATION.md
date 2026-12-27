@@ -46,7 +46,7 @@ package. If the changes are still on a feature branch, use that worktree rather
 than an older main checkout. Replace the example path:
 
 ```sh
-cd /path/to/gsd-cli-repo-bootstrap
+cd /path/to/gsd-cli
 pipx install .
 hash -r
 

@@ -181,7 +181,7 @@ def sessions_command(args):
     sessions.sessions_command(root, list(args))
 
 
-RELEASES = 'https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/download'
+RELEASES = 'https://github.com/jacob-consulting/gsd-cli/releases/download'
 
 
 def tui_extra_message(version: str) -> str:

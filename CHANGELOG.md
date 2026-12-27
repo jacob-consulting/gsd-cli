@@ -8,21 +8,21 @@ have not been assigned to a release in this document.
 | Status | Version | Release date |
 |---|---|---|
 | Unreleased | Not yet assigned | — |
-| Released | [4.0.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v4.0.0) | 2026-12-15 |
-| Released | [3.2.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.2.1) | 2026-12-15 |
-| Released | [3.2.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.2.0) | 2026-12-15 |
-| Released | [3.1.2](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.1.2) | 2026-12-14 |
-| Released | [3.1.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.1.1) | 2026-12-14 |
-| Released | [3.1.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.1.0) | 2026-12-02 |
-| Released | [3.0.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.0.0) | 2026-11-24 |
-| Released | [2.1.5](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.5) | 2026-11-16 |
-| Released | [2.1.4](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.4) | 2026-11-16 |
-| Released | [2.1.3](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.3) | 2026-11-16 |
-| Released | [2.1.2](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.2) | 2026-11-16 |
-| Released | [2.1.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.1) | 2026-11-16 |
-| Released | [2.1.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.0) | 2026-11-16 |
-| Released | [2.0.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.0.1) | 2026-11-13 |
-| Released | [2.0.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.0.0) | 2026-11-13 |
+| Released | [4.0.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v4.0.0) | 2026-12-15 |
+| Released | [3.2.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.2.1) | 2026-12-15 |
+| Released | [3.2.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.2.0) | 2026-12-15 |
+| Released | [3.1.2](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.1.2) | 2026-12-14 |
+| Released | [3.1.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.1.1) | 2026-12-14 |
+| Released | [3.1.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.1.0) | 2026-12-02 |
+| Released | [3.0.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.0.0) | 2026-11-24 |
+| Released | [2.1.5](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.5) | 2026-11-16 |
+| Released | [2.1.4](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.4) | 2026-11-16 |
+| Released | [2.1.3](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.3) | 2026-11-16 |
+| Released | [2.1.2](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.2) | 2026-11-16 |
+| Released | [2.1.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.1) | 2026-11-16 |
+| Released | [2.1.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.0) | 2026-11-16 |
+| Released | [2.0.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.0.1) | 2026-11-13 |
+| Released | [2.0.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.0.0) | 2026-11-13 |
 
 The current package version in `pyproject.toml` is `4.0.0`. Version 2.0.0 is the
 first release tracked here. Earlier release history has not been backfilled.
@@ -33,7 +33,7 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
 
 ## Unreleased
 
-## [4.0.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v4.0.0) — 2026-12-15
+## [4.0.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v4.0.0) — 2026-12-15
 
 ### Changed
 
@@ -54,13 +54,13 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
 - `gsd-cli docs` writes the blueprint pages into `.gsd-cli/docs/`.
 - Every collaborator must upgrade before the migration commit lands: a 3.x `gsd-cli init` on a migrated project would seed a fresh root policy. See [Moving from 3.x](docs/configuration.md#moving-from-3x).
 
-## [3.2.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.2.1) — 2026-12-15
+## [3.2.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.2.1) — 2026-12-15
 
 ### Fixed
 
 - `gsd-cli tui` without the `tui` extra told users to run `pipx install 'gsd-workflow-cli[tui]'`, which fails because gsd-cli is not on PyPI. It now names the release wheel of the installed version, or the checkout when gsd-cli runs from source.
 
-## [3.2.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.2.0) — 2026-12-15
+## [3.2.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.2.0) — 2026-12-15
 
 ### Added
 
@@ -70,37 +70,37 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
 
 - `RUNTIME BLUEPRINT --config` checks models and efforts against GSD 1.25 again. GSD 1.25 expects a project context where earlier releases took the project directory, so the resolver failed and every preview reported `incomplete` with no resolved values. Installations from before 1.25 still resolve as before.
 
-## [3.1.2](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.1.2) — 2026-12-14
+## [3.1.2](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.1.2) — 2026-12-14
 
 ### Fixed
 
 - `gsd-cli tui` finds and follows OpenCode 2.x reviewers. OpenCode 2 records sessions in new database tables (`session_v2`, `session_message`, `session_part`), which the viewer did not read, so OpenCode reviews run after upgrading showed no session log. Sessions from OpenCode 1.x, including those in a database migrated to 2.x, still read as before.
 
-## [3.1.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.1.1) — 2026-12-14
+## [3.1.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.1.1) — 2026-12-14
 
 ### Changed
 
 - The starter policy's `gsd.min_version` is raised from 1.21.0 to 1.25.0, the current GSD release. `gsd-cli init` writes it only into new policies; existing project policies keep their own minimum.
 
-## [3.1.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.1.0) — 2026-12-02
+## [3.1.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.1.0) — 2026-12-02
 
 ### Added
 
 - `gsd-cli tui [--phase PHASE]` follows cross-AI reviewers' findings live during `/gsd-review` and reopens past review runs. It is read-only and needs the `tui` extra (`pipx install 'gsd-workflow-cli[tui]'`). Press `l` on a finished reviewer to switch between its report and its session log.
 
-## [3.0.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v3.0.0) — 2026-11-24
+## [3.0.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v3.0.0) — 2026-11-24
 
 - Replace workflow/level launches with explicit `gsd-cli RUNTIME BLUEPRINT` selection. Policies and JSON output now use version 2. Existing project policies require [manual conversion](MIGRATION.md#convert-a-version-one-project-policy). Historical session reports remain readable.
 - Resolve phase and per-agent model and effort from the installed runtime catalog, share review settings across a runtime’s blueprints, and manage ignored Claude agent definitions in the project. Preview shows field sources, planned file actions and resolver evidence.
 - Launch either runtime with full permission bypass by default. Pass `--secure` for the runtime’s normal permissions.
 
-## [2.1.5](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.5) — 2026-11-16
+## [2.1.5](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.5) — 2026-11-16
 
 ### Fixed
 
 - `gsd-cli init` now finds a project whose `.planning/` has no config file yet, such as one created only by `gsd-map-codebase`. Other commands still require a config file.
 
-## [2.1.4](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.4) — 2026-11-16
+## [2.1.4](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.4) — 2026-11-16
 
 ### Added
 
@@ -113,7 +113,7 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
 - The documented test command, the `test` task and CI run the unchanged suite with
   `python -m pytest -n auto tests`, in parallel on all CPUs.
 
-## [2.1.3](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.3) — 2026-11-16
+## [2.1.3](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.3) — 2026-11-16
 
 ### Fixed
 
@@ -121,7 +121,7 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
   also given, as they do without it. Before, `--json` made them a JSON usage error. Clusters that
   Click rejects, such as `-hX`, still give the usage envelope.
 
-## [2.1.2](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.2) — 2026-11-16
+## [2.1.2](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.2) — 2026-11-16
 
 ### Fixed
 
@@ -129,14 +129,14 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
   a `config` error naming the file (`NaN is not valid JSON`). Before, text-mode `status`, previews and
   JSON-mode previews crashed with a traceback, and `status --json` silently printed `null` in its place.
 
-## [2.1.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.1) — 2026-11-16
+## [2.1.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.1) — 2026-11-16
 
 ### Added
 
 - `gsd-cli --version` (`-V`) prints the installed gsd-cli version. It works outside a project and
   wins over `--json`.
 
-## [2.1.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.1.0) — 2026-11-16
+## [2.1.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.1.0) — 2026-11-16
 
 ### Added
 
@@ -162,7 +162,7 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
 - Raise the starter policy `gsd.min_version` from `1.20.1` to `1.21.0`, the current
   `@opengsd/gsd-core` release. Existing project policies are not modified.
 
-## [2.0.1](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.0.1) — 2026-11-13
+## [2.0.1](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.0.1) — 2026-11-13
 
 ### Added
 
@@ -173,7 +173,7 @@ appropriate, and retain an empty Unreleased section for subsequent changes.
   loading pinned documentation dependencies through uv. Additional MkDocs serve
   options can be passed after `--`.
 
-## [2.0.0](https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/tag/v2.0.0) — 2026-11-13
+## [2.0.0](https://github.com/jacob-consulting/gsd-cli/releases/tag/v2.0.0) — 2026-11-13
 
 ### Changed
 

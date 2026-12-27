@@ -90,7 +90,7 @@ jobs:
           python-version: "3.11"
       # gsd-cli is not on PyPI: install the wheel of a GitHub release. Pin the
       # release your team uses.
-      - run: pipx install https://github.com/alexander-jacob/gsd-cli-repo-bootstrap/releases/download/v3.2.0/gsd_workflow_cli-3.2.0-py3-none-any.whl
+      - run: pipx install https://github.com/jacob-consulting/gsd-cli/releases/download/v3.2.0/gsd_workflow_cli-3.2.0-py3-none-any.whl
       # One install per runtime the policy defines. Pin the version and keep it
       # in step with the GSD your team uses.
       - run: npx -y --package=@opengsd/gsd-core@1.25.0 -- gsd-core --claude --global
